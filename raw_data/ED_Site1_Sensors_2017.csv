@@ -1,0 +1,15 @@
+Borehole #,Length (m),Location,Elevation (m a.s.l.)
+ED2017_BH2,45.5,"27.93964932 LAT
+86.81597915 LON",4884.39
+,,,
+,,,
+Sensor #,Sensor ID,Distance from surface (m),
+T1,S1_45.0,45,
+T2,S1_44.0,44,
+T3,S1_43.0,43,
+T4,S1_40.0,40,
+T5,S1_37.5,37.5,
+T6,S1_35.0,35,
+T7,S1_25.0,25,
+T8,S1_15.0,15,
+T9,S1_5.0,5,

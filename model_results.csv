@@ -1,0 +1,7 @@
+site,model,Ts_fitted_C,rmse_C,bed,cts_depth_m,basal_melt_mm_per_a,strain_heat_mW_m2,friction_heat_mW_m2,u_def_m_per_a,u_b_m_per_a
+S3,A,-3.79,0.052,temperate,240.0,3.0,0.0,0.0,0.0,0.0
+S3,B,-5.65,0.539,temperate,240.0,8.0,27.4,16.7,10.0,5.0
+S3,C,-3.93,0.084,temperate,240.0,6.2,26.2,18.3,9.5,5.5
+S2,A,-0.64,0.136,temperate,120.0,5.3,0.0,0.0,0.0,0.0
+S2,B,-0.70,0.129,temperate,120.0,5.9,0.1,4.1,0.1,4.9
+S2,C,-0.66,0.134,temperate,120.0,5.7,0.1,4.1,0.1,4.9
